@@ -295,7 +295,6 @@
         (ok true)
     )
 )
-
 ;; Initialize stats
 (map-set platform-stats { key: "total-invoices" } u0)
 (map-set platform-stats { key: "total-volume" } u0)
