@@ -265,7 +265,6 @@
         (ok true)
     )
 )
-
 ;; Mark invoice as defaulted (only contract owner for now)
 (define-public (mark-defaulted (invoice-id uint))
     (let
