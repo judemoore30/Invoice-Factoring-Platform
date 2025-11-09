@@ -249,7 +249,6 @@
         (ok true)
     )
 )
-
 ;; Seller can cancel pending invoice
 (define-public (cancel-invoice (invoice-id uint))
     (let
