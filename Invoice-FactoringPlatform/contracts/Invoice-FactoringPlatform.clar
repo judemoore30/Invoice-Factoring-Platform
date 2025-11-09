@@ -286,7 +286,6 @@
         (ok true)
     )
 )
-
 ;; Admin: Update platform fee
 (define-public (set-platform-fee (new-fee-bps uint))
     (begin
