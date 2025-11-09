@@ -145,7 +145,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new invoice for factoring
 (define-public (create-invoice 
     (debtor principal)
