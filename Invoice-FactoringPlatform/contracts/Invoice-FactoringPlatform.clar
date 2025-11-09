@@ -221,7 +221,6 @@
         (ok true)
     )
 )
-
 ;; Debtor pays the invoice
 (define-public (pay-invoice (invoice-id uint))
     (let
