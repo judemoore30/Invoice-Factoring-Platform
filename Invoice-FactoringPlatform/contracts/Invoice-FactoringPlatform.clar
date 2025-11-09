@@ -187,7 +187,6 @@
         (ok invoice-id)
     )
 )
-
 ;; Investor funds an invoice
 (define-public (fund-invoice (invoice-id uint))
     (let
